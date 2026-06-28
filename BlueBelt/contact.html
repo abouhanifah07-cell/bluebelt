@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Blue Belt Business Associate Limited</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <!-- 1. HEADER & NAVIGATION -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo matching image_f9c03e.png colors -->
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="relative w-8 h-8 rotate-45 border-2 border-amber-500 flex items-center justify-center">
+                    <div class="w-6 h-6 border border-blue-900/40"></div>
+                </div>
+                <div class="flex flex-col select-none">
+                    <span class="text-xl font-bold tracking-tight text-[#1b365d] leading-none">Blue Belt</span>
+                    <span class="text-[10px] font-semibold text-amber-600 tracking-wider uppercase mt-0.5">Business Associate Ltd</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <ul class="hidden md:flex items-center gap-8 font-medium text-slate-600">
+                <li><a href="index.html" class="hover:text-[#1b365d] transition">Home</a></li>
+                <li><a href="services.html" class="hover:text-[#1b365d] transition">Our Services</a></li>
+                <li><a href="port-operations.html" class="hover:text-[#1b365d] transition">Port Operations</a></li>
+                <li><a href="contact.html" class="text-[#1b365d] font-semibold border-b-2 border-amber-500 pb-1">Contact Us</a></li>
+            </ul>
+
+            <!-- CTA Button -->
+            <div class="hidden sm:block">
+                <a href="tel:+255784487010" class="bg-[#1b365d] hover:bg-[#122542] text-white font-medium px-5 py-2.5 rounded transition shadow-sm inline-flex items-center gap-2">
+                    <i class="fa-solid fa-phone text-xs text-amber-400"></i> Call Now
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-slate-600 hover:text-[#1b365d] focus:outline-none">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- 2. JUMBOTRON WITH LIVE ACCENT BACKGROUND -->
+    <section class="relative bg-slate-900 text-white py-16 overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1423666639041-f56000c27a9a?auto=format&fit=crop&q=80&w=1200" alt="Contact Us Background" class="w-full h-full object-cover">
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
+            <h1 class="text-4xl font-extrabold tracking-tight">Connect With Us</h1>
+            <p class="text-slate-300 max-w-xl mx-auto text-base">
+                Have an inquiry about our cleaning services or TASAC port handling capacity? Reach out to our teams immediately.
+            </p>
+        </div>
+    </section>
+
+    <!-- 3. CONTACT WORKSPACE SPLIT (Details vs Message Form) -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid md:grid-cols-5 gap-12">
+        
+        <!-- Left Side: Interactive Contact Card details (2 Columns wide) -->
+        <div class="md:col-span-2 space-y-8">
+            <div>
+                <h2 class="text-2xl font-bold text-slate-900 mb-2">Office Information</h2>
+                <p class="text-slate-600 text-sm">We operate transparently from our corporate headquarters in Dar es Salaam.</p>
+            </div>
+
+            <div class="space-y-6">
+                <!-- Location Box -->
+                <div class="flex items-start gap-4">
+                    <div class="w-10 h-10 bg-blue-50 text-[#1b365d] rounded flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-slate-900 text-sm">Headquarters Address</h4>
+                        <p class="text-slate-600 text-sm mt-0.5">Mkulima House, Ubungo External,<br>Dar es Salaam, Tanzania.</p>
+                    </div>
+                </div>
+
+                <!-- Call Box -->
+                <div class="flex items-start gap-4">
+                    <div class="w-10 h-10 bg-amber-50 text-amber-600 rounded flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-slate-900 text-sm">Call / WhatsApp</h4>
+                        <a href="tel:+255784487010" class="block text-slate-600 text-sm mt-0.5 hover:text-[#1b365d] font-medium">+255 784 487 010</a>
+                    </div>
+                </div>
+
+                <!-- Email Box -->
+                <div class="flex items-start gap-4">
+                    <div class="w-10 h-10 bg-emerald-50 text-emerald-600 rounded flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-slate-900 text-sm">Corporate Email</h4>
+                        <a href="mailto:bluebeltb@gmail.com" class="block text-slate-600 text-sm mt-0.5 hover:text-[#1b365d] font-medium">bluebeltb@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Urgent WhatsApp Hook -->
+            <div class="p-6 bg-emerald-50 rounded-xl border border-emerald-200/60">
+                <h4 class="font-bold text-emerald-950 text-sm mb-1">Need an Immediate Response?</h4>
+                <p class="text-xs text-emerald-800 leading-relaxed mb-4">Click below to loop directly to our mobile customer support desk on WhatsApp.</p>
+                <a href="https://wa.me/255784487010" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-4 py-2.5 rounded transition inline-flex items-center gap-2 shadow-sm">
+                    <i class="fa-brands fa-whatsapp text-sm"></i> Launch WhatsApp Chat
+                </a>
+            </div>
+        </div>
+
+        <!-- Right Side: Contact Form (3 Columns wide) -->
+        <div class="md:col-span-3 bg-white p-8 rounded-xl shadow-sm border border-slate-200/60">
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Send an Instant Message</h3>
+            <p class="text-slate-500 text-xs mb-6">Fill out the particulars below, and an operations officer will respond via phone or email shortly.</p>
+            
+            <form action="#" method="POST" class="space-y-5">
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5 tracking-wider">Your Name</label>
+                        <input type="text" placeholder="John Doe" class="w-full text-sm border border-slate-200 rounded p-3 focus:outline-none focus:border-[#1b365d] transition bg-slate-50">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5 tracking-wider">Phone Number</label>
+                        <input type="tel" placeholder="+255..." class="w-full text-sm border border-slate-200 rounded p-3 focus:outline-none focus:border-[#1b365d] transition bg-slate-50">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5 tracking-wider">Email Address</label>
+                    <input type="email" placeholder="example@domain.com" class="w-full text-sm border border-slate-200 rounded p-3 focus:outline-none focus:border-[#1b365d] transition bg-slate-50">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5 tracking-wider">Required Division</label>
+                    <select class="w-full text-sm border border-slate-200 rounded p-3 focus:outline-none focus:border-[#1b365d] transition bg-slate-50 font-medium text-slate-700">
+                        <option>Professional Cleaning Services (Home/Apartment/Office)</option>
+                        <option>TASAC Port Operations Support</option>
+                        <option>General Corporate Inquiry</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5 tracking-wider">Detailed Message</label>
+                    <textarea rows="4" placeholder="Describe your requirement here..." class="w-full text-sm border border-slate-200 rounded p-3 focus:outline-none focus:border-[#1b365d] transition bg-slate-50"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-[#1b365d] hover:bg-[#122542] text-white font-bold py-3 rounded shadow transition tracking-wide text-sm">
+                    Submit Secure Inquiry
+                </button>
+            </form>
+        </div>
+
+    </section>
+
+    <!-- 4. FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-2 md:grid-cols-3 gap-12 mb-12">
+            <div class="space-y-4">
+                <span class="text-xl font-bold tracking-tight text-white">Blue Belt <span class="text-amber-500 font-normal text-sm block">Business Associate Limited</span></span>
+                <p class="text-sm text-slate-500">
+                    Your premier partner for professional cleaning frameworks and regulated TASAC port solutions in Tanzania.
+                </p>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4">Quick Navigation</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+                    <li><a href="services.html" class="hover:text-white transition">Cleaning Services</a></li>
+                    <li><a href="port-operations.html" class="hover:text-white transition">TASAC Port Operations</a></li>
+                    <li><a href="contact.html" class="hover:text-white transition">Contact Details</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4">Office Location & Info</h4>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-start gap-2">
+                        <i class="fa-solid fa-map-pin mt-1 text-amber-500"></i>
+                        <span><strong>Headquarters:</strong> Mkulima House, Ubungo External, Dar es Salaam, Tanzania</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i class="fa-solid fa-phone text-amber-500"></i>
+                        <span>+255 784 487 010</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i class="fa-solid fa-envelope text-amber-500"></i>
+                        <span>bluebeltb@gmail.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+            &copy; 2026 Blue Belt Business Associate Limited. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
